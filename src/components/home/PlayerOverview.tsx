@@ -29,7 +29,7 @@ export default function PlayerOverview() {
     {
       icon: Shield,
       label: t('overview.organization'),
-      value: 'TROWN GAMING',
+      value: 'THROW GAMING',
       detail: 'TWG',
     },
     {

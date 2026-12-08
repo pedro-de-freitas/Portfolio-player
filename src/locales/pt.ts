@@ -62,16 +62,13 @@ const pt = {
     description: 'Conheça os heróis que definem meu estilo de jogo, meu nível de domínio e minha leitura do meta competitivo.',
     game: 'MOBILE LEGENDS: BANG BANG',
     role: 'ESPECIALISTA EM MID LANE',
-
     mainsEyebrow: 'MEUS PICKS DE IDENTIDADE',
     mainsTitle: 'MEUS MAINS.',
     heroCount: 'HERÓIS',
-
     poolEyebrow: 'POOL COMPLETA',
     poolTitle: 'MINHA POOL.',
     poolDescription: 'Todos os heróis que fazem parte das minhas opções de jogo, organizados de acordo com meu nível de domínio.',
     search: 'BUSCAR HERÓI...',
-
     filters: {
       all: 'TODOS',
       main: 'MAIN',
@@ -79,13 +76,10 @@ const pt = {
       training: 'TREINANDO',
       lowUsage: 'POUCO UTILIZADOS',
     },
-
     masteryEyebrow: 'DOMÍNIO DO JOGADOR',
     masteryTitle: 'MEU DOMÍNIO.',
-
     metaEyebrow: 'META ATUAL · ANÁLISE BL4TBOY',
     metaTitle: 'META ATUAL.',
-
     tiers: {
       main: 'MAIN',
       mastered: 'MUITO BEM',
@@ -97,17 +91,48 @@ const pt = {
       playable: 'JOGÁVEL',
       offMeta: 'OFF META',
     },
-
     picks: 'PICKS',
     masteryNote: 'Classificação pessoal baseada no meu domínio e experiência com cada herói.',
     metaNote: 'Classificação baseada na minha leitura individual do meta atual. Não representa um ranking oficial.',
-
     loading: 'CARREGANDO HERO POOL...',
     error: 'Não foi possível carregar as imagens da API. Os nomes dos heróis continuam disponíveis.',
     noResults: 'Nenhum herói encontrado.',
-
     attribution: 'Dados e imagens de heróis: MLBBDex e Mobile Legends Wiki. Conteúdo de terceiros pertencente aos respectivos titulares. Tier lists e classificações pessoais: BL4TBOY.',
     source: 'FONTE DOS DADOS · MLBBDex',
+  },
+
+  highlightsPage: {
+    eyebrow: 'BL4TBOY · MOMENTOS COMPETITIVOS',
+    title: 'GAMEPLAY',
+    titleHighlight: 'HIGHLIGHTS.',
+    description: 'Os melhores momentos da minha trajetória competitiva. Jogadas, decisões e momentos que representam meu estilo de jogo.',
+    featured: 'DESTAQUES',
+    latest: 'VÍDEOS RECENTES',
+    latestDescription: 'Confira minhas últimas jogadas e momentos dentro do jogo.',
+    categories: {
+      all: 'TODOS',
+      outplays: 'OUTPLAYS',
+      teamfights: 'TEAM FIGHTS',
+      midlane: 'MID LANE',
+      tournaments: 'CAMPEONATOS',
+      gameplay: 'GAMEPLAY',
+    },
+    platforms: {
+      tiktok: 'ASSISTA NO TIKTOK',
+      instagram: 'ASSISTA NO INSTAGRAM',
+      youtube: 'ASSISTA NO YOUTUBE',
+    },
+    social: {
+      instagram: 'https://www.instagram.com/fa.bl4tboy/',
+      tiktok: 'https://www.tiktok.com/@bl4tboymid?lang=pt-BR',
+    },
+    empty: 'NOVOS DESTAQUES EM BREVE',
+    emptyDescription: 'Estou preparando novos vídeos e momentos para compartilhar.',
+    follow: 'ACOMPANHE MINHA JORNADA',
+    followDescription: 'Siga minhas redes sociais para não perder nenhum destaque.',
+    views: 'VISUALIZAÇÕES',
+    watch: 'ASSISTIR VÍDEO',
+    featuredLabel: 'DESTAQUE',
   },
 
   playerPage: {

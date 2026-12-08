@@ -7,7 +7,7 @@ import MainHeroes from '../../components/heroes/MainHeroes'
 import HeroFilters from '../../components/heroes/HeroFilters'
 import HeroCard from '../../components/heroes/HeroCard'
 import MasteryTierList from '../../components/heroes/MasteryTierList'
-import MetaTierList from '../../components/heroes/MetaTierlist'
+import MetaTierList from '../../components/heroes/MetaTierList'
 
 import {
   allHeroNames,

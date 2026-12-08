@@ -56,6 +56,60 @@ const pt = {
     rights: 'TODOS OS DIREITOS RESERVADOS.',
   },
 
+  heroesPage: {
+    eyebrow: 'BL4TBOY · MID LANE',
+    title: 'POOL DE HERÓIS',
+    description: 'Conheça os heróis que definem meu estilo de jogo, meu nível de domínio e minha leitura do meta competitivo.',
+    game: 'MOBILE LEGENDS: BANG BANG',
+    role: 'ESPECIALISTA EM MID LANE',
+
+    mainsEyebrow: 'MEUS PICKS DE IDENTIDADE',
+    mainsTitle: 'MEUS MAINS.',
+    heroCount: 'HERÓIS',
+
+    poolEyebrow: 'POOL COMPLETA',
+    poolTitle: 'MINHA POOL.',
+    poolDescription: 'Todos os heróis que fazem parte das minhas opções de jogo, organizados de acordo com meu nível de domínio.',
+    search: 'BUSCAR HERÓI...',
+
+    filters: {
+      all: 'TODOS',
+      main: 'MAIN',
+      mastered: 'JOGO MUITO BEM',
+      training: 'TREINANDO',
+      lowUsage: 'POUCO UTILIZADOS',
+    },
+
+    masteryEyebrow: 'DOMÍNIO DO JOGADOR',
+    masteryTitle: 'MEU DOMÍNIO.',
+
+    metaEyebrow: 'META ATUAL · ANÁLISE BL4TBOY',
+    metaTitle: 'META ATUAL.',
+
+    tiers: {
+      main: 'MAIN',
+      mastered: 'MUITO BEM',
+      training: 'TREINANDO',
+      lowUsage: 'POUCO USO',
+      meta: 'META',
+      strong: 'FORTE',
+      situational: 'SITUACIONAL',
+      playable: 'JOGÁVEL',
+      offMeta: 'OFF META',
+    },
+
+    picks: 'PICKS',
+    masteryNote: 'Classificação pessoal baseada no meu domínio e experiência com cada herói.',
+    metaNote: 'Classificação baseada na minha leitura individual do meta atual. Não representa um ranking oficial.',
+
+    loading: 'CARREGANDO HERO POOL...',
+    error: 'Não foi possível carregar as imagens da API. Os nomes dos heróis continuam disponíveis.',
+    noResults: 'Nenhum herói encontrado.',
+
+    attribution: 'Dados e imagens de heróis: MLBBDex e Mobile Legends Wiki. Conteúdo de terceiros pertencente aos respectivos titulares. Tier lists e classificações pessoais: BL4TBOY.',
+    source: 'FONTE DOS DADOS · MLBBDex',
+  },
+
   playerPage: {
     hero: {
       eyebrow: 'PERFIL COMPETITIVO · BRASIL',

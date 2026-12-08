@@ -1,8 +1,10 @@
+
 import { Routes, Route } from 'react-router-dom'
+
 import MainLayout from '../layouts/MainLayout'
 import Home from '../pages/home/Home'
 import Player from '../pages/player/Player'
-
+import Heroes from '../pages/heroes/Heroes'
 
 export default function AppRoutes() {
   return (
@@ -10,6 +12,7 @@ export default function AppRoutes() {
       <Route element={<MainLayout />}>
         <Route path="/" element={<Home />} />
         <Route path="/player" element={<Player />} />
+        <Route path="/heroes" element={<Heroes />} />
       </Route>
     </Routes>
   )
